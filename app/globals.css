@@ -8,3 +8,15 @@ body { margin: 0; background: #0B1530; font-family: var(--font-inter), Arial, sa
 h1, h2, h3, .font-heading { font-family: var(--font-poppins), Arial, sans-serif; }
 a { text-underline-offset: 4px; }
 ::selection { background: #F5A623; color: #0B1530; }
+
+/* The source design keeps a compact reading rhythm on phone screens. */
+@media (max-width: 639px) {
+  main > section:nth-of-type(n + 3) {
+    padding-top: 3.5rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+
+  main > section h2 {
+    letter-spacing: -0.035em;
+  }
+}
