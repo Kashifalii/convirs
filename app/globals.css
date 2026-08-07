@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #0B1530; font-family: var(--font-inter), Arial, sans-serif; }
+h1, h2, h3, .font-heading { font-family: var(--font-poppins), Arial, sans-serif; }
+a { text-underline-offset: 4px; }
+::selection { background: #F5A623; color: #0B1530; }

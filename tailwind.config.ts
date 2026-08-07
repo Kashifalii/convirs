@@ -1,0 +1,3 @@
+import type { Config } from 'tailwindcss';
+const config: Config = { content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'], theme: { extend: { colors: { navy: { 950: '#0B1530', 900: '#101B3D', 800: '#1B2A52', 700: '#263963' }, amber: { 400: '#FBBF24', 500: '#F5A623', 600: '#DF8D0D' }, cream: { 100: '#FDF3DC' }, slate: { 50: '#F7F8FC' }, lavender: { 100: '#E9ECFB' }, ink: { 900: '#111827' } }, boxShadow: { soft: '0 14px 36px rgba(11,21,48,.16)', glow: '0 0 0 1px rgba(255,255,255,.08)' }, backgroundImage: { grain: 'radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px)' } } }, plugins: [] };
+export default config;
