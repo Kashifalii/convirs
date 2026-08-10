@@ -8,4 +8,21 @@ import { ResultsSection } from '@/components/sections/ResultsSection';
 import { TickerBar } from '@/components/sections/TickerBar';
 import { WhatWeDo } from '@/components/sections/WhatWeDo';
 import { WhatWeOffer } from '@/components/sections/WhatWeOffer';
-export default function Home() { return <><Header /><main><Hero /><TickerBar /><ProblemsSection /><ResultsSection /><WhatWeDo /><WhatWeOffer /><QuickSetup /><LocalPartner /></main><Footer /></>; }
+export default function Home() {
+  return (
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <TickerBar />
+        <ProblemsSection />
+        <ResultsSection />
+        <WhatWeDo />
+        <WhatWeOffer />
+        <QuickSetup />
+        <LocalPartner />
+      </main>
+      <Footer />
+    </>
+  );
+}
